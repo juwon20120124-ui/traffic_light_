@@ -1,4 +1,4 @@
-const ITST_ID = '1134';
+const ITST_ID = '972';
 const URL_BASE = 'https://t-data.seoul.go.kr/apig/apiman-gateway/tapi/v2xSignalPhaseTimingFusionCurrentInfo/1.0';
 
 module.exports = async (req, res) => {
